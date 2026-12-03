@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Winter Plinko</string>
+
+    <string name="splash_title">WINTER PLINKO</string>
+    <string name="splash_subtitle">DROP · MATCH · COLLECT</string>
+    <string name="loading">LOADING</string>
+
+    <string name="play">PLAY</string>
+    <string name="drop">DROP</string>
+    <string name="drop_again">DROP AGAIN</string>
+    <string name="nudge">NUDGE</string>
+    <string name="menu">MENU</string>
+    <string name="levels">LEVELS</string>
+    <string name="tutorial">TUTORIAL</string>
+    <string name="collection">COLLECTION</string>
+    <string name="missions">MISSIONS</string>
+    <string name="settings">SETTINGS</string>
+    <string name="next">NEXT</string>
+    <string name="back">BACK</string>
+    <string name="claim">CLAIM</string>
+    <string name="open_pack">OPEN PACK 120 SNOW</string>
+    <string name="resume">RESUME</string>
+    <string name="reset">RESET</string>
+    <string name="cancel">CANCEL</string>
+    <string name="close">CLOSE</string>
+
+    <string name="cd_logo">Winter Plinko emblem</string>
+    <string name="cd_pause">Pause the round</string>
+    <string name="cd_home">Back to the menu</string>
+
+    <string name="menu_level_ready">LEVEL %1$d READY</string>
+    <string name="menu_hint">DRAG THE RAIL, TAP DROP, MATCH THE GIFT</string>
+    <string name="menu_empty">PLAY TO EARN YOUR FIRST STAR</string>
+    <string name="snow_balance">%1$d SNOW</string>
+    <string name="value_fraction">%1$d/%2$d</string>
+
+    <string name="stat_best">BEST</string>
+    <string name="stat_stars">STARS</string>
+    <string name="stat_cards">CARDS</string>
+    <string name="stat_sets">SETS</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_matched">MATCHED</string>
+    <string name="stat_snow">SNOW</string>
+
+    <string name="token_star">STAR</string>
+    <string name="token_bauble">BAUBLE</string>
+    <string name="token_gift">GIFT</string>
+    <string name="token_snowflake">SNOWFLAKE</string>
+    <string name="token_candy">CANDY CANE</string>
+
+    <string name="game_tokens">TOKENS %1$d/%2$d</string>
+    <string name="game_ribbons_state">%1$d of %2$d ribbons left</string>
+    <string name="game_hint">DRAG THE RAIL TO AIM · TAP DROP</string>
+    <string name="game_multiplier">x%1$s</string>
+    <string name="nudge_ready">READY</string>
+    <string name="drop_disabled">Disabled while the token falls</string>
+    <string name="nudge_state">Frost charge %1$d percent</string>
+    <string name="score_state">Score %1$d</string>
+
+    <string name="pause_title">PAUSED</string>
+    <string name="pause_body">The board is waiting for you.</string>
+
+    <string name="result_win">GIFTS WRAPPED!</string>
+    <string name="result_lose">OUT OF RIBBONS</string>
+    <string name="new_card">NEW CARD</string>
+    <string name="card_progress">CARD PROGRESS %1$d/%2$d DROPS</string>
+    <string name="result_stars">%1$d of 3 stars earned</string>
+
+    <string name="tutorial_title">HOW TO PLAY</string>
+    <string name="tut_1_title">DRAG THE RAIL</string>
+    <string name="tut_1_body">Slide your finger across the top rail to choose one of the aim slots.</string>
+    <string name="tut_2_title">TAP DROP</string>
+    <string name="tut_2_body">The token falls through seven peg rows and bounces one lane at every row.</string>
+    <string name="tut_3_title">MATCH THE GIFT</string>
+    <string name="tut_3_body">Land in the gift box that matches the token shown in the header chip.</string>
+    <string name="tut_4_title">RIBBON PEGS PAY MORE</string>
+    <string name="tut_4_body">Clip a gold ribbon peg on the way down and the drop multiplier climbs.</string>
+    <string name="step_counter">%1$d/%2$d</string>
+
+    <string name="levelmap_title">LEVEL MAP</string>
+    <string name="levelmap_hint">CLEAR A LEVEL TO OPEN THE NEXT ONE</string>
+    <string name="level_number">%1$d</string>
+    <string name="locked">LOCKED</string>
+    <string name="cd_locked">Locked level</string>
+    <string name="cd_level">Level %1$d with %2$d stars</string>
+
+    <string name="collection_title">COLLECTION</string>
+    <string name="collection_empty">PLAY TO UNLOCK YOUR FIRST CARD</string>
+    <string name="pack_needs">Needs 120 snowflakes</string>
+    <string name="set_bonus_token">+1 TOKEN</string>
+    <string name="set_bonus_ribbon">+1 RIBBON</string>
+
+    <string name="set_village">WINTER VILLAGE</string>
+    <string name="set_forest">FOREST FRIENDS</string>
+    <string name="set_treats">SWEET TREATS</string>
+    <string name="set_night">NIGHT SKY</string>
+
+    <string name="card_lantern">LANTERN LANE</string>
+    <string name="card_lantern_note">Paper lanterns over a frozen canal.</string>
+    <string name="card_bakery">CORNER BAKERY</string>
+    <string name="card_bakery_note">Warm windows on the market square.</string>
+    <string name="card_bridge">SNOW BRIDGE</string>
+    <string name="card_bridge_note">A stone arch under fresh powder.</string>
+    <string name="card_fox">QUIET FOX</string>
+    <string name="card_fox_note">Red tail curled around a pine root.</string>
+    <string name="card_owl">SNOW OWL</string>
+    <string name="card_owl_note">Watching the clearing from a tall fir.</string>
+    <string name="card_deer">YOUNG DEER</string>
+    <string name="card_deer_note">First tracks across the meadow.</string>
+    <string name="card_cocoa">COCOA MUG</string>
+    <string name="card_cocoa_note">Marshmallows melting at the rim.</string>
+    <string name="card_gingerbread">GINGER HOUSE</string>
+    <string name="card_gingerbread_note">Icing tiles and a candy door.</string>
+    <string name="card_candycane">PEPPERMINT CANE</string>
+    <string name="card_candycane_note">Striped and hooked over a branch.</string>
+    <string name="card_aurora">AURORA ARCH</string>
+    <string name="card_aurora_note">Green light folding over the hills.</string>
+    <string name="card_comet">LATE COMET</string>
+    <string name="card_comet_note">A slow streak above the rooftops.</string>
+    <string name="card_northstar">NORTH STAR</string>
+    <string name="card_northstar_note">The brightest point of the long night.</string>
+
+    <string name="missions_title">MISSIONS</string>
+    <string name="mission_match">LAND 8 MATCHING TOKENS</string>
+    <string name="mission_ribbon">HIT 5 RIBBON PEGS IN ONE LEVEL</string>
+    <string name="mission_stars">EARN 6 STARS</string>
+    <string name="mission_clean">FINISH A LEVEL WITHOUT LOSING A RIBBON</string>
+    <string name="mission_cards">OPEN 2 PICTURE CARDS</string>
+    <string name="mission_multiplier">REACH A x3 MULTIPLIER</string>
+    <string name="mission_reward">+%1$d SNOW</string>
+    <string name="mission_state">Progress %1$d of %2$d</string>
+
+    <string name="set_snowfall">SNOWFALL</string>
+    <string name="opt_full">FULL</string>
+    <string name="opt_light">LIGHT</string>
+    <string name="opt_off">OFF</string>
+    <string name="set_aim">AIM GUIDE</string>
+    <string name="set_dropside">DROP SIDE</string>
+    <string name="opt_left">LEFT</string>
+    <string name="opt_right">RIGHT</string>
+    <string name="reset_progress">RESET PROGRESS</string>
+    <string name="reset_title">RESET PROGRESS?</string>
+    <string name="reset_body">Stars, cards, snowflakes and missions are cleared. Display options are kept.</string>
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+</resources>
